@@ -1,0 +1,1 @@
+启动监控管理器 rabbitmq-plugins enable rabbitmq_management
